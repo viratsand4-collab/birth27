@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(135deg, #f0f8ff, #dbe9ff);
+      font-family: 'Comic Sans MS', 'Segoe Print', cursive, sans-serif;
+      color: #0b3d91;
+    }
+
+    .container {
+      text-align: center;
+      max-width: 900px;
+      width: 100%;
+      padding: 30px;
+      box-sizing: border-box;
+    }
+
+    .gallery {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 30px;
+    }
+
+    .gallery img {
+      width: 240px;
+      max-width: 100%;
+      border-radius: 20px;
+      border: 4px solid #4a90e2;
+      box-shadow: 0 18px 35px rgba(0, 0, 0, 0.12);
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .gallery img:hover {
+      transform: translateY(-8px) scale(1.02);
+      box-shadow: 0 22px 40px rgba(0, 0, 0, 0.18);
+    }
+
+    .birthday-title {
+      margin: 0 auto 12px;
+      font-size: clamp(2.4rem, 4.5vw, 4.8rem);
+      letter-spacing: 0.18em;
+      color: #1a4c9f;
+      animation: floatText 3s ease-in-out infinite;
+      display: inline-block;
+      text-shadow: 0 0 20px rgba(74, 144, 226, 0.5);
+    }
+
+    @keyframes floatText {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(10px); }
+    }
+
+    .message-box {
+      margin: 0 auto 24px;
+      max-width: 760px;
+      background: rgba(255, 255, 255, 0.92);
+      border: 2px solid #7fb1ff;
+      border-radius: 28px;
+      padding: 22px 24px;
+      box-shadow: 0 16px 35px rgba(27, 84, 171, 0.15);
+      min-height: 110px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .message {
+      margin: 0;
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #16356f;
+    }
+
+    .next-button {
+      margin: 0 auto;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 14px 28px;
+      font-size: 1rem;
+      color: white;
+      background: linear-gradient(135deg, #3b79f1, #1c4cb8);
+      border: none;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+      text-decoration: none;
+      box-shadow: 0 14px 28px rgba(26, 79, 176, 0.24);
+    }
+
+    .next-button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 18px 30px rgba(26, 79, 176, 0.3);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="gallery">
+      <img src="./index.html/images/img1.jpg" alt="Birthday Image 1" onclick="showMessage('padida parama!sandhiya maari poruppa irukka kathukko. Happy birthday')">
+      <img src="./index.html/images/img2.jpg" alt="Birthday Image 2" onclick="showMessage('samatha iruppa nu patha thollaiya vandhurukkaa! seri oru samathana ponna kootitu vandha adha pathu kathuppa nu partha nee andha amaidhiyana ponnukum thollaiya irukkae paavam sandhiya! happy birthday!')">
+      <img src="./index.html/images/img3.jpg" alt="Birthday Image 3" onclick="showMessage('na onnum soldrakku illa avingalae sollitanga! happy birthday gol anna!')">
+    </div>
+
+    <h1 class="birthday-title">Happy Birthday</h1>
+
+    <div class="message-box">
+      <p class="message" id="birthdayMessage">Click an image to see your special birthday message.</p>
+    </div>
+
+    <button class="next-button" onclick="window.location.href = 'happy-birthday-gols-final.html'">Next</button>
+  </div>
+
+  <script>
+    function showMessage(text) {
+      var message = document.getElementById('birthdayMessage');
+      message.textContent = text;
+    }
+  </script>
+</body>
+</html>
